@@ -107,3 +107,44 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.paper-box[id] {
+    scroll-margin-top: $masthead-height;
+}
+
+.paper-box-image > a {
+    max-width: 400px;
+    min-width: 0;
+    line-height: 0;
+}
+
+.paper-box .paper-box-image > a img {
+    max-width: 100%;
+}
+
+.paper-venues {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em;
+    margin-bottom: .65em;
+
+    .badge {
+        position: static;
+        margin: 0;
+        padding: .15em .7em;
+    }
+
+    a.badge {
+        color: white;
+        background-color: #146659;
+        text-decoration: none;
+
+        &:hover, &:focus {
+            text-decoration: underline;
+        }
+    }
+
+    & + h3 {
+        margin-top: 0;
+    }
+}

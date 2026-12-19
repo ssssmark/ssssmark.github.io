@@ -11,9 +11,10 @@ redirect_from:
 
 I’m currently a second year master student at Fudan University at the School of Computer Science of Fudan University. I am a member of [Fudan NLP Lab](https://nlp.fudan.edu.cn/), advised by Prof. [Xuanjing Huang (黄萱菁)](https://xuanjing-huang.github.io/) and Associate Prof. [Tao Gui(桂 韬)](https://guitaowufeng.github.io/). I got my bachelor's degree from Tongji University, advised by Associate Prof. [Dawei Cheng](http://cs1.tongji.edu.cn/~dawei/).
 
-My research interest mainly lies in Multimodal reasoning, LLM Agent, Reinforcement Learning and Efficient AI.
+I study **LLM agents**, especially **working agents**, with a focus on **reinforcement learning**, **agent memory**, and **data-centric AI**.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Three papers accepted at **ICLR 2027** — [CAFE](#cafe), [WorkForge](https://arxiv.org/abs/2610.04906), and [RAR²](https://arxiv.org/abs/2611.39795)! <span style="display: inline-block;">See you in San Francisco! 🇺🇸</span>
 - *2026.8*: &nbsp;🎉🎉 Our paper **Entropy Is Not Enough: Unlocking Effective Reinforcement Learning for Visual Reasoning via Vision-Anchored Token Selection** is accepted by EMNLP 2026 Findings!
 - *2026.1*: &nbsp;🎉🎉 Our paper **Unlocking the Essence of Beauty: Advanced Aesthetic Reasoning with Relative-Absolute Policy Optimization**  is accepted by ICLR 2026! See you in Brazil🇧🇷!
 - *2025.12*: &nbsp;🎉🎉 Our Agent memory survey  **Memory in the Age of AI Agents** is released on [arXiv](https://arxiv.org/abs/2512.13564)!
@@ -26,6 +27,29 @@ My research interest mainly lies in Multimodal reasoning, LLM Agent, Reinforceme
 - <span style="display: inline-flex; align-items: center; justify-content: center; width: 160px; height: 75px; vertical-align: middle; margin-right: 10px;"><img src="/images/ByteDance_logo_English.png" alt="Bytedance" style="max-width: 160px; max-height: 50px;"></span><span style="display: inline-block; vertical-align: middle;">**2025.4 - 2026.4**<br>Bytedance, Data-Capcut AIGC research <br>Shanghai, China</span>
 
 # 📝 Selected Publications
+<small>† Equal contribution</small>
+
+<div class="paper-box" id="cafe">
+  <div class="paper-box-image">
+    <a href="/images/cafe.png"><img src="/images/cafe.png" alt="CAFE alternates between training a search agent and training its critic." width="3300" height="1286"></a>
+  </div>
+  <div class="paper-box-text" markdown="1">
+<div class="paper-venues">
+  <span class="badge">ICLR 2027</span>
+  <a class="badge" href="https://openreview.net/forum?id=hQh2nxC0p3">NeurIPS 2026 Meta-Agents Workshop</a>
+</div>
+
+### CAFE: Self-Improving Search Agents Need Co-Evolving Feedback
+
+**Boyang Liu**<sup>†</sup>, Senjie Jin<sup>†</sup>, Peixin Wang<sup>†</sup>, Zhangyue Yin, Yibo Wang, Yuhao Zhou, et al.
+
+**CAFE** trains a single model as both a search agent and a critic. The agent learns when to ask for feedback. The critic learns how to correct a search by comparing successful and failed attempts that share the same initial steps.
+
+[Paper](https://arxiv.org/abs/2608.24794) · [PDF](https://arxiv.org/pdf/2608.24794)
+
+  </div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 Findings</div><img src='../images/vepo.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
